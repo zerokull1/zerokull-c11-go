@@ -6,6 +6,7 @@
 #define ZEROKULL_H
 
 #include <stdint.h>
+#include "quantum_pll.h"
 #include <stddef.h>
 #include <stdbool.h>
 #include <stdalign.h>
