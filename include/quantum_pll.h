@@ -1,5 +1,5 @@
 // ZEROMANI (zerokull1) | 0x5A45524F4D414E49ULL
-// Cross-Architecture C11 Phase-Locked Loop (p = n * p_1 = measurement)
+// Cross-Architecture C11 Hardware Latency & Cache Timing Guard
 #ifndef ZEROKULL_QUANTUM_PLL_H
 #define ZEROKULL_QUANTUM_PLL_H
 
